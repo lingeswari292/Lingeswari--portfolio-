@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lingeswari L | Portfolio</title>
+<style>
+:root{--ink:#29243b;--muted:#777187;--purple:#7764a8;--lav:#eee9f8;--pale:#faf8fd;--line:#e8e2f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#f5f2f9;color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;line-height:1.65}
+.page{width:min(1080px,calc(100% - 34px));margin:34px auto;background:white;border:1px solid var(--line);box-shadow:0 22px 65px #30244c1a;border-radius:22px;overflow:hidden}
+header{padding:42px 7% 34px;background:linear-gradient(125deg,#f1ecfa,#fbf9fe 65%,#e9e1f5)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.brand{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--purple);font-weight:800}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;font-size:.72rem;font-weight:800;color:#625879}
+.hero{margin-top:58px;max-width:690px}.kicker{color:var(--purple);font-size:.72rem;letter-spacing:.19em;text-transform:uppercase;font-weight:850;margin:0 0 12px}
+h1{font:500 clamp(2.7rem,7vw,5rem)/1 Georgia,serif;letter-spacing:-.045em;margin:0;color:#302744}
+.subtitle{font-size:1.05rem;color:#716983;margin:17px 0 0}
+.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}.btn{border-radius:30px;padding:10px 17px;border:1px solid var(--purple);font-size:.8rem;font-weight:800;cursor:pointer;text-decoration:none}
+.primary{background:var(--purple);color:white}.secondary{background:white;color:var(--purple)}
+main{padding:12px 7% 38px}section{padding:27px 0;border-bottom:1px solid var(--line);scroll-margin-top:18px}section:last-child{border:0}
+.head{display:flex;align-items:center;gap:13px;margin-bottom:15px}.num{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--lav);color:var(--purple);font-size:.7rem;font-weight:850}
+h2{font:500 1.55rem Georgia,serif;margin:0;color:#352b4a}p{font-size:.92rem;color:#655e75;margin:0}
+.edu{padding:18px 20px;background:var(--pale);border:1px solid var(--line);border-radius:13px}.strong{font-weight:850;color:#382e4e}.meta{font-size:.84rem;color:var(--muted);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.skill{padding:15px 17px;border:1px solid var(--line);border-radius:13px;background:white}
+.skill b{display:block;color:#3c3154;font-size:.9rem}.skill span{font-size:.78rem;color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:13px}.pill{background:var(--lav);color:#5d4c83;padding:8px 13px;border-radius:30px;font-size:.82rem;font-weight:750}
+.soft{background:#f6f3f9;color:#635b70;border:1px solid #ebe5f1}.note{font-size:.78rem;color:#91899f;margin-top:10px}
+.platforms{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}.platform{padding:12px 17px;border:1px solid var(--line);border-radius:12px;background:var(--pale);font-weight:800;color:#51436e;font-size:.86rem}
+footer{text-align:center;background:#faf8fd;border-top:1px solid var(--line);padding:17px;color:#8b8398;font-size:.76rem}
+.fade{animation:rise .7s ease both}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.page{width:100%;margin:0;border:0;border-radius:0}.top{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{margin-top:42px}header{padding:30px 7%}main{padding:8px 7% 28px}.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{animation:none}*{transition:none!important}}
+@media print{body{background:white}.page{width:100%;margin:0;border:0;box-shadow:none}nav,.actions{display:none}section,.edu,.skill{break-inside:avoid}}
+</style></head>
+<body><div class="page"><header>
+<div class="top"><div class="brand">Personal Portfolio</div><nav><a href="#about">ABOUT</a><a href="#education">EDUCATION</a><a href="#skills">SKILLS</a><a href="#learning">LEARNING</a><a href="#contact">CONTACT</a></nav></div>
+<div class="hero fade"><p class="kicker">Computer Science · Student Portfolio</p><h1>Lingeswari L</h1><p class="subtitle">B.Sc. Computer Science Student · Curious Learner · Future Professional</p>
+<div class="actions"><button class="btn primary" onclick="window.print()">Download Resume · PDF</button><a class="btn secondary" href="#about">Explore Portfolio ↓</a></div></div>
+</header><main>
+<section id="about" class="fade"><div class="head"><span class="num">01</span><h2>About Me</h2></div><p>I am a second-year B.Sc. Computer Science student with an interest in technology and continuous learning. I am building my foundation in programming, databases and data-related tools through academic learning and online courses. I enjoy exploring new concepts, improving my problem-solving approach and developing skills that will help me grow in the field of computer science.</p></section>
+<section id="education" class="fade"><div class="head"><span class="num">02</span><h2>Education</h2></div><div class="edu"><div class="strong">Bachelor of Science in Computer Science</div><div class="meta">Second Year · Undergraduate</div><div class="meta">PSGR Krishnammal College for Women</div><div class="meta">Coimbatore, Tamil Nadu, India</div></div></section>
+<section id="skills" class="fade"><div class="head"><span class="num">03</span><h2>Technical Skills</h2></div><div class="grid"><div class="skill"><b>C Programming</b><span>Programming language</span></div><div class="skill"><b>SQL</b><span>Database query language</span></div><div class="skill"><b>Power BI</b><span>Data visualisation tool</span></div><div class="skill"><b>Microsoft Office</b><span>Productivity applications</span></div></div></section>
+<section class="fade"><div class="head"><span class="num">04</span><h2>Currently Exploring</h2></div><p>Areas I am interested in learning and developing further:</p><div class="pills"><span class="pill">Python Programming</span><span class="pill">Artificial Intelligence</span><span class="pill">Problem Solving</span><span class="pill">Programming Fundamentals</span></div><p class="note">These are learning goals and areas of exploration, not claims of completed proficiency.</p></section>
+<section class="fade"><div class="head"><span class="num">05</span><h2>Soft Skills</h2></div><div class="pills"><span class="pill soft">Time Management</span><span class="pill soft">Communication Skills</span><span class="pill soft">Teamwork</span><span class="pill soft">Adaptability</span><span class="pill soft">Quick Learning</span><span class="pill soft">Self-Motivation</span></div></section>
+<section id="learning" class="fade"><div class="head"><span class="num">06</span><h2>Certifications &amp; Learning</h2></div><p>Continuing to build knowledge through online learning platforms:</p><div class="platforms"><span class="platform">Coursera</span><span class="platform">UiPath</span><span class="platform">NPTEL</span></div></section>
+<section id="contact" class="fade"><div class="head"><span class="num">07</span><h2>Connect With Me</h2></div><p>For professional networking and updates, visit my LinkedIn profile:</p><div class="pills"><a class="pill" style="text-decoration:none" href="https://www.linkedin.com/in/lingeswari-l-0b19043b1/" target="_blank" rel="noopener noreferrer">View LinkedIn Profile ↗</a></div></section>
+</main><footer>© 2026 Lingeswari L · Personal Portfolio</footer></div></body></html>
